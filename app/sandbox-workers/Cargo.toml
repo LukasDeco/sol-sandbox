@@ -1,0 +1,22 @@
+[package]
+name = "sol-sandbox-workers"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "sol-sandbox-workers"
+path = "src/main.rs"
+
+[dependencies]
+sol-sandbox-core.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+redis.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+dotenvy.workspace = true
+hostname = "0.3"
